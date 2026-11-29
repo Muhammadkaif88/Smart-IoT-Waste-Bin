@@ -1,0 +1,15 @@
+# Local credentials (keep private)
+secrets.h
+
+# Arduino / PlatformIO build artifacts
+*.hex
+*.bin
+*.elf
+build/
+.pio/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.docx

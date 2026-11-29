@@ -62,19 +62,17 @@ When the waste level reaches `80%`, the system sends a `bin_full` notification a
    - `Blynk` (`BlynkSimpleEsp8266`)
    - `ESP8266WiFi`
    - `Servo`
-3. Copy `secrets.example.h` to `secrets.h` in the same sketch folder and fill in your credentials:
+3. Open `smartwastebinbhss_copy_.ino` and update your Blynk and Wi-Fi credentials at the top of the file:
    - `BLYNK_AUTH_TOKEN`
    - `BLYNK_TEMPLATE_ID`
    - `BLYNK_TEMPLATE_NAME`
-   - `WIFI_SSID`
-   - `WIFI_PASS`
+   - `ssid` and `pass`
 4. Adjust `EMPTY_DISTANCE` and `FULL_DISTANCE` in `smartwastebinbhss_copy_.ino` to match your physical bin dimensions.
 5. Select **Generic ESP8266 Module** (or your ESP8266 board) and upload `smartwastebinbhss_copy_.ino`.
 
 ## Repository Contents
 
 - `smartwastebinbhss_copy_.ino` — Main ESP8266 firmware sketch
-- `secrets.example.h` — Template for Wi-Fi and Blynk credentials (copy to `secrets.h`)
 - `smartwastebin-iot.png` — System wiring diagram
 - `Smart_IoT_Waste_Bin_Project_Document.docx` — Full project documentation
 

@@ -1,6 +1,3 @@
-# Local credentials (keep private)
-secrets.h
-
 # Arduino / PlatformIO build artifacts
 *.hex
 *.bin

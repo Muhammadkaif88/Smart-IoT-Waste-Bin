@@ -1,4 +1,6 @@
-#include "secrets.h"
+#define BLYNK_AUTH_TOKEN "Eju0VF59WraViAxNWkLCbXPnl1hdio18"
+#define BLYNK_TEMPLATE_ID "TMPL3SQ7SjaTv"
+#define BLYNK_TEMPLATE_NAME "iotsmartwastebin"
 
 #define BLYNK_PRINT Serial
 
@@ -10,8 +12,8 @@
 // WIFI
 // =====================================================
 
-char ssid[] = WIFI_SSID;
-char pass[] = WIFI_PASS;
+char ssid[] = "MUHAMMEDKAIF";
+char pass[] = "1234512345";
 
 // =====================================================
 // PIN CONNECTIONS
